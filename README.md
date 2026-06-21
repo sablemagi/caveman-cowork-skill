@@ -4,6 +4,18 @@ A persistent output-compression mode for Claude (Cowork + Claude Code). Two inte
 
 ---
 
+## Why I built this
+
+I'm not a developer. I use Claude through Cowork for writing, thinking, and document work — strategy papers, emails, research, daily notes.
+
+The back-and-forth adds up. Every "Here's what I'll do next", "It's worth noting that", "Let me know if you have any questions" costs tokens without adding anything. I wanted that gone. But I didn't want a terse version of the email I was about to send.
+
+So the rule became: compress how Claude talks *to me*, not how it writes *for me*. That distinction is what this skill is.
+
+Inspired by [amanattar/caveman-claude-skill](https://github.com/amanattar/caveman-claude-skill) — the original. This rethinks it for non-developer users.
+
+---
+
 ## The key insight
 
 Caveman is how Claude **talks** — not how Claude **writes**.
@@ -25,8 +37,9 @@ Emails, memos, slide copy, reports — any artifact that's the actual deliverabl
 ## Activation
 
 ```
-caveman lite     → lite mode on
-caveman ultra    → ultra mode on
+caveman on       → lite mode (default)
+caveman lite     → lite mode explicitly
+caveman ultra    → ultra mode
 caveman off      → back to normal
 ```
 
